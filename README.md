@@ -6,6 +6,7 @@
 [![Privilege](https://img.shields.io/badge/ring--3-Zero%20Driver%20%7C%20Zero%20Admin-2EA043?style=for-the-badge)](#key-capabilities)
 [![SDK](https://img.shields.io/badge/SDK-C%20%7C%20C%2B%2B20%20%7C%20C%23%20Unity%20%7C%20Python-8957E5?style=for-the-badge)](sdk/README.md)
 [![ML](https://img.shields.io/badge/CUDA%20Ensemble-8%20Models%20%7C%20101.7M%20Params-F78166?style=for-the-badge)](#4-8-model-cuda-neural-ensemble-10173m-parameters)
+[![Benchmarks](https://img.shields.io/badge/benchmarks-54k%20Eval%20%7C%200%25%20FPR-3fb950?style=for-the-badge)](BENCHMARKS.md)
 
 **Pure User-Mode (Ring-3) Hardware Identity, Anti-Spoofing, Dual-Passport & Anti-Abuse Platform for Windows x64**
 
@@ -180,6 +181,16 @@ python ml\train_v11_silicon_abyss_reid_rtx4060.py
 python ml\train_v10_entangled_net_rtx4060.py
 python ml\train_v9_joint_passport_rtx4060.py
 ```
+
+---
+
+## Benchmarks & Threat Matrix
+
+Full per-class detection results, RTX 4060 latencies, Zero-Day OOD separation curves, and honest Ring-3 limitations are documented in **[BENCHMARKS.md](BENCHMARKS.md)** (reproducible via `python ml/run_benchmarks.py`):
+
+![KRY Identity Shield 1.0 Per-Class Spoofer & Private Bypass Benchmark](docs/assets/spoofer_detection_matrix.png)
+
+![KRY Identity Shield 1.0 CUDA Ensemble Footprint & Latency](docs/assets/ensemble_latency_and_params.png)
 
 ---
 
