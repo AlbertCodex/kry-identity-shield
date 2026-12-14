@@ -1,6 +1,7 @@
 # KRY Identity Shield 1.0
 
 [![Version](https://img.shields.io/badge/release-v1.0.0-0A84FF?style=for-the-badge)](https://github.com/AlbertCodex/kry-identity-shield/releases/tag/v1.0.0)
+[![License](https://img.shields.io/badge/license-Apache--2.0-blue?style=for-the-badge)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows%20x64-0078D6?style=for-the-badge)](#quickstart)
 [![Privilege](https://img.shields.io/badge/ring--3-Zero%20Driver%20%7C%20Zero%20Admin-2EA043?style=for-the-badge)](#key-capabilities)
 [![SDK](https://img.shields.io/badge/SDK-C%20%7C%20C%2B%2B20%20%7C%20C%23%20Unity%20%7C%20Python-8957E5?style=for-the-badge)](sdk/README.md)
@@ -201,3 +202,9 @@ python ml\verify_obf_and_decoys.py           # Zero plaintext string leaks in KR
 - **Zero Raw PII**: Serials, MACs, SIDs, and DUIDs are domain-separated salted HMAC-SHA256 hashes before leaving the client.
 - **No False-Positive Bans on Ambiguous Signals**: Guest VMs, Cloud PCs, active VPNs, legitimate DIY motherboard quirks, developer VMs/Hyper-V, and unlinked spoofers return explicit **soft gates (`NO BAN`)** with signed JSON appeal receipts (`KRYINC-*`) instead of irreversible bans.
 - **Host Hygiene**: Built-in post-ban tracer tests run inside isolated temporary sandboxes and leave zero artifacts on developer machines (`Found=0/14`).
+
+---
+
+## License
+
+Licensed under the **[Apache License, Version 2.0](LICENSE)**. Commercial use, modification, distribution, and patent use are permitted under the terms of the license.
