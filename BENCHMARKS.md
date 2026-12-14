@@ -6,6 +6,10 @@ All metrics and charts in this report are reproducible locally via [`ml/run_benc
 > - **Bare-Metal Timing & Zero-FP Host Tests**: Executed live on a real Windows 11 x64 bare-metal machine (`AMD Ryzen`, `Gigabyte A520M S2H`, `AMD fTPM 3.58.0.5`, `NVIDIA GeForce RTX 4060`, `HOST_VBS_ROOT`, active WireGuard/MTU-1400 VPN, VMware virtual NICs).
 > - **Adversarial & Private Bypass Matrix**: Evaluated across (a) **11 automated end-to-end protocol verification suites** running live `KRY_IdentityServer.exe` + `KRY_AntiSpoof_CLI.exe` + the 8-model CUDA sidecar, and (b) **54,000 held-out validation samples** (`26,000` real-world benign profiles, `24,000` attack profiles across 14 spoofer/bypass archetypes, and `4,000` unseen Zero-Day OOD combinations) from the Hardware Atlas 250k benchmark. These evaluate attack mechanisms and cross-layer telemetry contradictions rather than executing third-party commercial spoofer binaries.
 
+> **Important Reality Check — Targeted High-Quality Spoofing vs. Attacker Stability**
+> - **Against direct, high-quality, target-aware spoofing** (e.g., a custom Ring-0 driver or hypervisor engineered specifically to patch every probe in this stack consistently), **single-session detection efficiency drops sharply**. The 100% figures below measure synthetic/real-world-grounded telemetry distributions and general-purpose spoofer contradictions — not a bespoke attacker who has reverse-engineered and patched every single collector.
+> - **However, even against a high-end attacker, there is never lasting stability**: maintaining clean consistency across silicon physics (4-crystal drift, D3D11 GPU PUF, cache latency), firmware/OEM graphs, 7-way OS archaeology, behavioral kinematics, and continuous mid-session heartbeats over weeks of Windows/driver updates is fragile. A single missed stratum, runtime leak, or cross-session slip breaks the chain and re-links the identity.
+
 ---
 
 ## 1. Per-Class Spoofer & Private Bypass Detection (54,000 Held-Out Samples)

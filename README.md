@@ -186,7 +186,9 @@ python ml\train_v9_joint_passport_rtx4060.py
 
 ## Benchmarks & Threat Matrix
 
-Full per-class detection results, RTX 4060 latencies, Zero-Day OOD separation curves, and honest Ring-3 limitations are documented in **[BENCHMARKS.md](BENCHMARKS.md)** (reproducible via `python ml/run_benchmarks.py`):
+Full per-class detection results, RTX 4060 latencies, Zero-Day OOD separation curves, and honest Ring-3 limitations are documented in **[BENCHMARKS.md](BENCHMARKS.md)** (reproducible via `python ml/run_benchmarks.py`).
+
+> **Note on Real-World vs. Targeted Spoofing:** The charts below evaluate general-purpose spoofer archetypes on our 54k held-out Hardware Atlas benchmark. **Against direct, high-quality, target-aware Ring-0/hypervisor spoofing, single-session detection efficiency drops sharply.** Even then, however, the attacker never gets stability — keeping firmware, OEM graphs, silicon timing, 7-way OS archaeology, and runtime heartbeats permanently coherent across updates and sessions is brittle, and a single slip re-links the machine.
 
 ![KRY Identity Shield 1.0 Per-Class Spoofer & Private Bypass Benchmark](docs/assets/spoofer_detection_matrix.png)
 
