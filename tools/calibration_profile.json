@@ -1,0 +1,35 @@
+{
+  "structural_100pct_invariant": true,
+  "zero_false_spoofer_under_load": true,
+  "min_trust_under_load": 92,
+  "dram_row_ns": {
+    "idle": {
+      "min": 10.1,
+      "mean": 13.83,
+      "max": 20.7,
+      "std": 4.86
+    },
+    "heavy_load": {
+      "min": 10.0,
+      "mean": 12.77,
+      "max": 16.2,
+      "std": 2.57
+    },
+    "recommended_sigma_ns": 12.15
+  },
+  "nvme_4k_p25_us": {
+    "idle": {
+      "min": 107.8,
+      "mean": 110.8,
+      "max": 114.8,
+      "std": 2.94
+    },
+    "heavy_load": {
+      "min": 117.6,
+      "mean": 121.3,
+      "max": 123.6,
+      "std": 2.64
+    },
+    "recommended_sigma_us": 35.0
+  }
+}

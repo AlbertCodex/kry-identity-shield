@@ -1,0 +1,41 @@
+# Compiled binaries & build artifacts
+x64/
+build/
+out/
+*.obj
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.exe
+*.dll
+build.log
+
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Large ML weights & generated datasets (reproducible via ml/train_*.py or GitHub Releases)
+ml/weights/*.pt
+ml/weights/*.onnx
+ml/datasets/*.npz
+
+# Local runtime databases, logs & personal machine dumps (NEVER commit host telemetry)
+host_*.txt
+host_*.json
+*.jsonl
+kry_server_db*
+*_db.txt*
+*.log
+.tmp/
+ml/_tmp_*/
+*_verify/
+
+# IDE & OS metadata
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
