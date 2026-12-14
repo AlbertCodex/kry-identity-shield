@@ -1,5 +1,5 @@
 /*
- * KRY Identity Shield 1.0 — Drop-In C ABI Integration Example
+ * KRY Identity Shield 1.0 - Drop-In C ABI Integration Example
  * -----------------------------------------------------------
  * Shows how any game (alongside Free EAC/BattlEye) or B2B desktop SaaS
  * (free-trial / AI-credits anti-abuse) integrates KRY_AntiSpoof.dll in < 40 lines.
@@ -18,7 +18,7 @@ int main(int argc, char** argv) {
     KryAsInit(&cfg);
 
     printf("=================================================================\n");
-    printf("  KRY_DemoApp — Integrating KRY_AntiSpoof.dll (Pure Ring-3 SDK)\n");
+    printf("  KRY_DemoApp - Integrating KRY_AntiSpoof.dll (Pure Ring-3 SDK)\n");
     printf("=================================================================\n");
 
     KryAsAuditSummary sum{};

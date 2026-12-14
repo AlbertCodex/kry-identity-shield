@@ -8,7 +8,7 @@
 namespace kry {
 
 // =========================================================================
-// Anti-Spoofing 10.0 "Entangled Identity Physics" — Modular Core
+// Anti-Spoofing 10.0 "Entangled Identity Physics" - Modular Core
 // =========================================================================
 
 // 1) Builds 32-d Machine & Physical Environment Vector for KryEntangledNet (CLIP Cross-Attn)
@@ -58,7 +58,7 @@ void UpdateChronosMemories(std::array<float, 128>& zCore,
                            std::array<float, 128>& zRecent,
                            const std::array<float, 128>& zLive);
 
-// 4) Blinded Federated Cross-Studio Threat Bridge (Confirmed Bans ONLY — Zero Tracking of Clean Users!)
+// 4) Blinded Federated Cross-Studio Threat Bridge (Confirmed Bans ONLY - Zero Tracking of Clean Users!)
 struct FederatedThreatEntry {
     std::string fedToken;            // "KRYF-..."
     std::string originStudioTag;     // Pseudonymous studio hash (zero PII!)

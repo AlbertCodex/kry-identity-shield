@@ -1,5 +1,5 @@
 """
-KRY Anti-Spoofing 12.0 "Hardware Atlas & Titan V12" — Live E2E Verification Suite
+KRY Anti-Spoofing 12.0 "Hardware Atlas & Titan V12" - Live E2E Verification Suite
 =================================================================================
 Tests ALL v12.0 Ring-3 Hardware Atlas detectors + 34.4M SwiGLU KryTitanSpoofNetV12
 inside the 8-Model (~101.73M params) CUDA Sidecar against live C++ binaries:

@@ -1,5 +1,5 @@
 """
-KRY Anti-Spoofing 7.5 "Quantum Bus & Network Physics" — Live E2E Verification Suite
+KRY Anti-Spoofing 7.5 "Quantum Bus & Network Physics" - Live E2E Verification Suite
 ===================================================================================
 Tests:
   1) Clean Bare-Metal Win11 Host -> ALLOW TIER-1 (rc=0, Tripwire=0/4, BusSnoop=NO, Zero-FP!)

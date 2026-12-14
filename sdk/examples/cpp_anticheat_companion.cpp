@@ -1,5 +1,5 @@
 /*
- * KRY Identity Shield 1.0 — C++20 Anti-Cheat Companion & B2B Integration Example
+ * KRY Identity Shield 1.0 - C++20 Anti-Cheat Companion & B2B Integration Example
  * ------------------------------------------------------------------------------
  * Demonstrates:
  *   1) Zero-boilerplate local Ring-3 hardware & Hardware Atlas audit
@@ -42,7 +42,7 @@ int main(int argc, char** argv) {
         kry::shield::Client shield(cfg);
 
         std::printf("===================================================================\n");
-        std::printf("  KRY Identity Shield v%s — C++20 Anti-Cheat & B2B Companion\n", shield.version().c_str());
+        std::printf("  KRY Identity Shield v%s - C++20 Anti-Cheat & B2B Companion\n", shield.version().c_str());
         std::printf("  Mode: %s\n", shadowPilot ? "SHADOW-OBSERVE PILOT (0%% Friction)" : "LIVE ENFORCEMENT");
         std::printf("===================================================================\n");
 

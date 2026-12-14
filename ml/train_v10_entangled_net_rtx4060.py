@@ -1,5 +1,5 @@
 """
-KRY Anti-Spoofing 10.0 — KryEntangledNet (~8.1M Params) RTX 4060 Trainer
+KRY Anti-Spoofing 10.0 - KryEntangledNet (~8.1M Params) RTX 4060 Trainer
 ========================================================================
 CLIP-Style Bidirectional Cross-Attention Hardware-Human Entanglement Network!
 Projects BOTH:
@@ -8,7 +8,7 @@ Projects BOTH:
 into a SHARED 128-d Cross-Modal Latent Space + 4-Layer Bidirectional Cross-Attention Fusion.
 
 Detects:
-  0: GENUINE_COUPLED           (real human physically coupled to their live KRYM hardware — including pro players & GPU upgrades!)
+  0: GENUINE_COUPLED           (real human physically coupled to their live KRYM hardware - including pro players & GPU upgrades!)
   1: REPLAY_STOLEN_KRYH        (stolen/replayed behav64 injected onto a different PC's VBlank/HID/Ergonomics!)
   2: HID_VBLANK_PHASE_DESYNC   (kinematic polling quantization / frame-paced reaction contradicts live monitor & USB polling!)
   3: SYNTHETIC_BOT_MISMATCH    (scripted/DMA/AI-YOLO bot output decoupled from physiological human-hardware loop!)

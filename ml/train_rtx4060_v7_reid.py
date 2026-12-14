@@ -1,5 +1,5 @@
 """
-KRY v7.0 Anti-Spoofing 4.0 — 22M-Parameter Siamese Hardware Re-ID Transformer (RTX 4060)
+KRY v7.0 Anti-Spoofing 4.0 - 22M-Parameter Siamese Hardware Re-ID Transformer (RTX 4060)
 ----------------------------------------------------------------------------------------
 Trains `KryReIdSiamese22M` (~22M parameters, Feature-Tokenized 6-Layer Pre-LN Transformer
 over 36 hardware/physics/device-ledger similarity tokens + 256-d Metric Embedding + Zero-FP

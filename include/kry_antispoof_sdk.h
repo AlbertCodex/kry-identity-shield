@@ -1,6 +1,6 @@
 #pragma once
 /*
- * KRY Identity Shield 1.0 — Commercial C-ABI SDK (KRY_AntiSpoof.dll)
+ * KRY Identity Shield 1.0 - Commercial C-ABI SDK (KRY_AntiSpoof.dll)
  * ------------------------------------------------------------------
  * Pure User-Mode (Ring-3, No Kernel Driver, No Admin Rights, Zero BSOD Risk)
  * Hardware Identity, Anti-Spoofing, Dual-Passport & Anti-Abuse Platform for:
@@ -43,7 +43,7 @@ typedef enum KryAsPreset {
 
 typedef enum KryAsDecision {
     KRY_DECISION_ALLOW                = 0,
-    KRY_DECISION_SHADOW_WATCH         = 1, // Soft suspicion (e.g. BioReID / subnet) — NEVER auto-bans
+    KRY_DECISION_SHADOW_WATCH         = 1, // Soft suspicion (e.g. BioReID / subnet) - NEVER auto-bans
     KRY_DECISION_GATE_REMEDIATE       = 2, // Ask user to unload vulnerable driver / conflicting tool
     KRY_DECISION_GATE_DISABLE_SPOOFER = 3, // Proven spoofing with NO prior ban link -> disable spoofer + appeal receipt
     KRY_DECISION_BLOCK_REID_OR_BAN    = 4, // Confirmed ban evasion / crypto tamper / VM forgery / fraud cluster

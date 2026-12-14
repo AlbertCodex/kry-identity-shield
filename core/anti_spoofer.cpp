@@ -675,7 +675,7 @@ void EvaluateSpooferConsistency(
         r.mismatchReasons.push_back("Kernel Boot Integrity Weakened (TESTSIGNING/NOINTEGRITYCHECKS active in BCD)");
     }
     if (r.qpcFreqHz > 0 && (r.timerJitterRatio < 0.78 || r.timerJitterRatio > 1.28)) {
-        r.mismatchReasons.push_back("QPC vs Interrupt/Precise Clock Drift (" + std::to_string(r.timerJitterRatio) + "x — timer hook suspected)");
+        r.mismatchReasons.push_back("QPC vs Interrupt/Precise Clock Drift (" + std::to_string(r.timerJitterRatio) + "x - timer hook suspected)");
     }
 
     if (r.ntApiSplitDetected) {

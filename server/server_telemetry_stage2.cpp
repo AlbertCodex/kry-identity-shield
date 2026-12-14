@@ -788,7 +788,7 @@ void RunTelemetryStage2(ServerContext& srv, SOCKET cli, TelemetryEvalCtx& ctx) {
                     }
                 }
                 // Permanently archive compact Machine Dossier (KRYM) + Human Behavioral Passport (KRYH)
-                // + Opt-in Blinded Federated Ban Token (CONFIRMED BANS ONLY — zero tracking of clean players!)
+                // + Opt-in Blinded Federated Ban Token (CONFIRMED BANS ONLY - zero tracking of clean players!)
                 if (activeHumanIdx >= 0 && activeHumanIdx < static_cast<int>(humanDb.size())) {
                     if (rec.status == "BANNED") {
                         humanDb[activeHumanIdx].everBanned = true;

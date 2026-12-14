@@ -1,5 +1,5 @@
 """
-KRY Anti-Spoofing 8.0 "Dual-Passport (KRYM <-> KRYH)" — Live E2E Verification Suite
+KRY Anti-Spoofing 8.0 "Dual-Passport (KRYM <-> KRYH)" - Live E2E Verification Suite
 ===================================================================================
 Tests ALL 9 real-world scenarios against the live 6-Model (~59.2M params) CUDA Sidecar,
 KRY_IdentityServer.exe, and Permanent SQLite Dual-Passport Vault:

@@ -1,5 +1,5 @@
 """
-KRY Anti-Spoofing 11.0 "Silicon Abyss & OS Archaeology" — 64-d Siamese Re-ID Trainer (RTX 4060 BF16)
+KRY Anti-Spoofing 11.0 "Silicon Abyss & OS Archaeology" - 64-d Siamese Re-ID Trainer (RTX 4060 BF16)
 ====================================================================================================
 Upgrades KryReIdSiamese from 48-d -> 64-d (~21.2M params) incorporating all 16 new Stratum 0-3
 bare-metal Silicon Abyss & OS Archaeology features [48..63]:

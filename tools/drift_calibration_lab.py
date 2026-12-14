@@ -1,5 +1,5 @@
 """
-KRY Anti-Spoofing 5.5 — Real-World Physics Drift & Load Calibration Lab (Front 1)
+KRY Anti-Spoofing 5.5 - Real-World Physics Drift & Load Calibration Lab (Front 1)
 ---------------------------------------------------------------------------------
 Measures real stability of KRY_AntiSpoof.dll Ring-3 hardware & silicon anchors on THIS PC across:
   - Phase A: Idle Baseline (3 samples)

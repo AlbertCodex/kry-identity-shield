@@ -1,5 +1,5 @@
 """
-KRY Anti-Spoofing 11.0 — Binary String Hardening & Decoy Labyrinth Auditor
+KRY Anti-Spoofing 11.0 - Binary String Hardening & Decoy Labyrinth Auditor
 ==========================================================================
 Directly inspects compiled `x64/Release/KRY_AntiSpoof.dll` bytes (ASCII & UTF-16LE):
   1) Verifies ZERO plaintext leakage of protected v11.0 registry paths, DLL names & HLSL source.

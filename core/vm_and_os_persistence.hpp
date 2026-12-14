@@ -4,7 +4,7 @@
 
 namespace kry {
 
-// Anti-Spoofing 6.5 — Dedicated Guest VM Classifier + "Scorched-OS" Tier-0 Persistence Layer
+// Anti-Spoofing 6.5 - Dedicated Guest VM Classifier + "Scorched-OS" Tier-0 Persistence Layer
 // 1) Classifies real Guest VMs (VMware, VirtualBox, QEMU/KVM, Hyper-V Guest, Parallels, Xen,
 //    Cloud VPS, Stealth GPU-Passthrough KVM) separately from spoofers -> VERDICT GATE_EXIT_VM,
 //    with explicit Zero-FP protection for bare-metal Windows 11 VBS/HVCI/WSL2 Root Partition hosts.

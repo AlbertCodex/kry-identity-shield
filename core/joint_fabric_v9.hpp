@@ -7,7 +7,7 @@
 namespace kry {
 
 // =========================================================================
-// Anti-Spoofing 9.0 "Joint Identity Fabric" — Modular & Universal Primitives
+// Anti-Spoofing 9.0 "Joint Identity Fabric" - Modular & Universal Primitives
 // =========================================================================
 
 // 1) Cancelable Orthogonal BioHash (Q_tenant on R^128 via 16 Householder Reflections)

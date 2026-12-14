@@ -1,5 +1,5 @@
 """
-KRY Anti-Spoofing 6.0 ("Deep-Earth Forensics") — Train Upgraded 48-d ReID & 44-d SpooferDNA on RTX 4060
+KRY Anti-Spoofing 6.0 ("Deep-Earth Forensics") - Train Upgraded 48-d ReID & 44-d SpooferDNA on RTX 4060
 -------------------------------------------------------------------------------------------------------
 1) KryReIdSiameseV6 (21.18M params, 48 anchors = 36 classic/v4 + 12 Deep-Earth 6.0 anchors!)
    New anchors [36..47]:

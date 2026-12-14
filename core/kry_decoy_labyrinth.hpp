@@ -75,7 +75,7 @@ __declspec(noinline) inline uint64_t InspectPlaintextRegistryCache(uint64_t salt
 
     // Always-false opaque predicate #3: square of any integer mod 4 is ONLY 0 or 1, never 3!
     if (((v * v) & 3ULL) == 3ULL) {
-        static const char* kDecoyNoteA = "congrats on decompiling a dead branch — nothing to find here";
+        static const char* kDecoyNoteA = "congrats on decompiling a dead branch - nothing to find here";
         static const char* kDecoyNoteB = "bad idea poking around this dll, everything real is encrypted and wiped";
         for (const char* p = kDecoyNoteA; *p; ++p) h = (h * 131ULL) ^ static_cast<uint8_t>(*p);
         for (const char* p = kDecoyNoteB; *p; ++p) h = (h * 137ULL) ^ static_cast<uint8_t>(*p);

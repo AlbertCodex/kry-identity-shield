@@ -1,6 +1,6 @@
 #pragma once
 /*
- * KRY Identity Shield 1.0 — Header-Only C++17/20 RAII SDK Wrapper
+ * KRY Identity Shield 1.0 - Header-Only C++17/20 RAII SDK Wrapper
  * ---------------------------------------------------------------
  * Designed for drop-in integration into:
  *   - Game clients paired with Free EAC / BattlEye / custom anti-cheat

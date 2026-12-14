@@ -1,5 +1,5 @@
 """
-KRY Anti-Spoofing 6.0 ("Deep-Earth Forensics") — Live E2E Verification Suite
+KRY Anti-Spoofing 6.0 ("Deep-Earth Forensics") - Live E2E Verification Suite
 ----------------------------------------------------------------------------
 1) Prints REAL host PC Deep-Earth 6.0 readout (all 12 exotic Ring-3 vectors + 0 contradictions on clean host!)
 2) Boots 5-Model 6.0 CUDA Sidecar (53.7M params: ReID_48d + Foundation_24M + SpooferDNA_44d + BioReID + GNN_GAT)

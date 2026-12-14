@@ -1,5 +1,5 @@
 """
-KRY Identity Shield 1.0 — Dedicated 8-Model (~101.73M Params) CUDA Neural Sidecar
+KRY Identity Shield 1.0 - Dedicated 8-Model (~101.73M Params) CUDA Neural Sidecar
 ---------------------------------------------------------------------------------
 Loads all 8 hardware identity, anti-spoofing, and behavioral passport models from `ml/weights/`:
   1) INFER_REID           -> KryReIdSiameseV11    (21.19M, 64-anchor Bare-Metal Hardware Re-ID)

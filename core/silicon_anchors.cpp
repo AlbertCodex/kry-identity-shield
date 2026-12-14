@@ -220,7 +220,7 @@ void CollectNetworkTopologyForensics(AntiSpooferReport& out) {
     WSADATA wsa{};
     bool wsaInit = (WSAStartup(MAKEWORD(2, 2), &wsa) == 0);
 
-    // 1. Local LAN ARP Neighbor MAC Table (GetIpNetTable2) — detects same LAN even with MAC spoof / router spoof
+    // 1. Local LAN ARP Neighbor MAC Table (GetIpNetTable2) - detects same LAN even with MAC spoof / router spoof
     PMIB_IPNET_TABLE2 pNetTbl = nullptr;
     if (GetIpNetTable2(AF_UNSPEC, &pNetTbl) == NO_ERROR && pNetTbl) {
         std::set<std::string> neighborMacs;

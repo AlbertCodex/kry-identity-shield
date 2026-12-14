@@ -1,5 +1,5 @@
 """
-KRY Identity Shield 1.0 — Backward-Compatible Python ctypes Binding
+KRY Identity Shield 1.0 - Backward-Compatible Python ctypes Binding
 -------------------------------------------------------------------
 Re-exports ShieldClient and C-ABI structures from `sdk/python/kry_identity_shield.py`.
 """

@@ -85,7 +85,7 @@ std::string CanonMacHex(const std::string& s) {
 }
 
 // =========================================================================
-// 1. Real Direct3D 11 HLSL Compute Shader — GPU Silicon Micro-Timing PUF
+// 1. Real Direct3D 11 HLSL Compute Shader - GPU Silicon Micro-Timing PUF
 // =========================================================================
 
 uint32_t ReadBe32(const uint8_t* p) {

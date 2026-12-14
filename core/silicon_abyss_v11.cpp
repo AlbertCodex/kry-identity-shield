@@ -84,7 +84,7 @@ std::string CanonMacHex(const std::string& s) {
 }
 
 // =========================================================================
-// 1. Real Direct3D 11 HLSL Compute Shader — GPU Silicon Micro-Timing PUF
+// 1. Real Direct3D 11 HLSL Compute Shader - GPU Silicon Micro-Timing PUF
 // =========================================================================
 void CollectGpuComputeSiliconPuf(AntiSpooferReport& rep) {
     HMODULE hD3d11 = LoadLibraryW(KRY_OBF_W(L"d3d11.dll").c_str());
@@ -411,7 +411,7 @@ void CollectCpuMicroarchAndCoreMatrix(AntiSpooferReport& rep) {
 // 3. Raw Firmware Archaeology (Non-Serial SMBIOS Struct + ACPI OEM/BGRT/FPDT/TPM2)
 // =========================================================================
 void CollectRawFirmwareArchaeology(AntiSpooferReport& rep) {
-    // 3a) Raw SMBIOS ('RSMB') — hash ONLY non-serial structural invariants across Types 0,4,7,8,9,17,19,32,41!
+    // 3a) Raw SMBIOS ('RSMB') - hash ONLY non-serial structural invariants across Types 0,4,7,8,9,17,19,32,41!
     UINT rsmbSz = GetSystemFirmwareTable('RSMB', 0, nullptr, 0);
     if (rsmbSz > 8 && rsmbSz < 512 * 1024) {
         std::vector<uint8_t> raw(rsmbSz);

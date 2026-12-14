@@ -201,7 +201,7 @@ void EvaluateKernelXRayFindings(KernelXRayStatus& st) {
     if (r.cr0WpEnabled == 0 && (st.driverConnected || st.simulatedRing0)) {
         st.kernelRiskScore += 60;
         proofs.push_back("R0_CR0_WRITE_PROTECT_CLEARED");
-        st.findings.push_back("CPU CR0.WP (Write Protect) cleared — active Ring-0 kernel code patching");
+        st.findings.push_back("CPU CR0.WP (Write Protect) cleared - active Ring-0 kernel code patching");
     }
 
     if (r.hvPresentBit != 0 && r.kernelRdtscCpuidCycles >= 1800) {

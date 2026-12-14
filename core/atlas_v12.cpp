@@ -56,7 +56,7 @@ double ShannonEntropyStr(const std::string& s) {
 // =========================================================================
 // 1. Disk-Backed Ring-3 HWID API Inline-Hook Integrity Scanner (Zero-FP!)
 //    Compares first 12 bytes of loaded Win32/NT HWID APIs against clean PE
-//    bytes on disk in C:\Windows\System32\ — catches MinHook/Detours/Trampolines!
+//    bytes on disk in C:\Windows\System32\ - catches MinHook/Detours/Trampolines!
 // =========================================================================
 bool ReadDiskExportPrologue(const std::wstring& dllDiskPath, const char* funcName, uint8_t outBytes[12]) {
     std::ifstream f(dllDiskPath, std::ios::binary);

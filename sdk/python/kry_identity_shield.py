@@ -1,10 +1,10 @@
 """
-KRY Identity Shield 1.0 — Official Python SDK & B2B REST Client
+KRY Identity Shield 1.0 - Official Python SDK & B2B REST Client
 ---------------------------------------------------------------
 Provides two drop-in clients:
-  1) ShieldClient        — Local Windows ctypes wrapper for KRY_AntiSpoof.dll
+  1) ShieldClient        - Local Windows ctypes wrapper for KRY_AntiSpoof.dll
                            (pure Ring-3 hardware audit + Zero-Trust server verification)
-  2) ShieldGatewayClient — Lightweight stdlib HTTP REST client for the B2B API Gateway
+  2) ShieldGatewayClient - Lightweight stdlib HTTP REST client for the B2B API Gateway
                            (no third-party dependencies required)
 """
 

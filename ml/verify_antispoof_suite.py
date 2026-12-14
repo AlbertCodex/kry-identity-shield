@@ -1,5 +1,5 @@
 """
-KRY Anti-Spoofing 5.0 — Standalone Product End-to-End Verification Suite
+KRY Anti-Spoofing 5.0 - Standalone Product End-to-End Verification Suite
 Tests:
   1) KRY_DemoApp.exe (drop-in C-ABI KRY_AntiSpoof.dll local audit + live server verification)
   2) KRY_AntiSpoof_CLI.exe standalone host diagnostic

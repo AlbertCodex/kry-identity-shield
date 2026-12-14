@@ -1,5 +1,5 @@
 """
-KRY Anti-Spoofing 5.5 — Automated Red-vs-Blue Adversarial Self-Play Engine (Front 4, RTX 4060)
+KRY Anti-Spoofing 5.5 - Automated Red-vs-Blue Adversarial Self-Play Engine (Front 4, RTX 4060)
 ----------------------------------------------------------------------------------------------
 Red Agent: Evolves 12,000 mutated spoofer evasion vectors trying to fool KryReIdSiamese22M
            (dropping p_same < 0.90 on a genuinely same banned PC without replacing the whole PC!).

@@ -1,5 +1,5 @@
 """
-KRY Anti-Spoofing 12.0 "Hardware Atlas & Titan V12" — Real-World-Grounded 250K Dataset & 30M CUDA Trainer
+KRY Anti-Spoofing 12.0 "Hardware Atlas & Titan V12" - Real-World-Grounded 250K Dataset & 30M CUDA Trainer
 =========================================================================================================
 Built on real 2025-2026 PC ecosystem telemetry & anti-spoofing forensics:
   - Steam 2026 hardware distribution (52.5% Intel / 47.5% AMD, 72.3% NVIDIA / 19.2% AMD / 8% Intel GPU,

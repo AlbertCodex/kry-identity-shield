@@ -1,5 +1,5 @@
 /**
- * KRY Identity Shield 1.0 — Node.js / Electron Binding (B2B Desktop SaaS & AI Trial Anti-Abuse)
+ * KRY Identity Shield 1.0 - Node.js / Electron Binding (B2B Desktop SaaS & AI Trial Anti-Abuse)
  * Wraps KRY_DemoApp.exe / KRY_AntiSpoof.dll cleanly with zero native C++ build toolchain needed.
  */
 

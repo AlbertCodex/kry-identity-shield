@@ -1,5 +1,5 @@
 """
-KRY Anti-Spoofing 11.0 "Silicon Abyss & OS Archaeology" — Live E2E Verification Suite
+KRY Anti-Spoofing 11.0 "Silicon Abyss & OS Archaeology" - Live E2E Verification Suite
 =====================================================================================
 Tests ALL v11.0 bare-metal HWID & OS archaeology breakthroughs against live binaries
 + upgraded 64-d KryReIdSiameseV11 (21.19M) in the 7-Model (~67.3M) CUDA Sidecar:

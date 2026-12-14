@@ -1,5 +1,5 @@
 """
-KRY Anti-Spoofing 6.5 — Live End-to-End Verification Suite
+KRY Anti-Spoofing 6.5 - Live End-to-End Verification Suite
 ==========================================================
 Tests:
   1) Clean Win11 Bare-Metal VBS/WSL2 Root Partition Host -> ALLOW (rc=0, Zero-FP!)

@@ -1,5 +1,5 @@
 """
-KRY Anti-Spoofing 9.0 "Joint Identity Fabric" — Live End-to-End Verification Suite
+KRY Anti-Spoofing 9.0 "Joint Identity Fabric" - Live End-to-End Verification Suite
 ==================================================================================
 Tests ALL 10 v9.0 breakthroughs against the live 6-Model (~59.27M params) CUDA Sidecar
 (with KryHumanPassportNetV9 probabilistic mu+kappa!), KRY_IdentityServer.exe, and SQLite Vault:

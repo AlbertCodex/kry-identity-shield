@@ -1,5 +1,5 @@
 """
-KRY Anti-Spoofing 9.0 — KryHumanPassportNet-V9 Probabilistic (mu, kappa) RTX 4060 Trainer
+KRY Anti-Spoofing 9.0 - KryHumanPassportNet-V9 Probabilistic (mu, kappa) RTX 4060 Trainer
 =========================================================================================
 Upgrades KryHumanPassportNet with:
   1) Probabilistic von Mises-Fisher Spherical Embedding: outputs BOTH unit vector mu (128-d)

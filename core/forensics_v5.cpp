@@ -210,8 +210,8 @@ void ScanModuleStomping(AntiSpooferReport& rep) {
                                 nullptr, OPEN_EXISTING, FILE_ATTRIBUTE_NORMAL, nullptr);
         if (hf == INVALID_HANDLE_VALUE) continue;
 
-        // Compare first 32KB (8 pages) of .text — skips relocations by allowing tiny diff budget (< 24 bytes/page)
-        // whereas Module-Stomping overwrites 100s–4096 bytes of shellcode/DLL code!
+        // Compare first 32KB (8 pages) of .text - skips relocations by allowing tiny diff budget (< 24 bytes/page)
+        // whereas Module-Stomping overwrites 100s-4096 bytes of shellcode/DLL code!
         DWORD checkBytes = (std::min<DWORD>)(32768u, (std::min<DWORD>)(textSec->SizeOfRawData, textSec->Misc.VirtualSize));
         std::vector<uint8_t> diskBuf(checkBytes);
         LARGE_INTEGER off{};

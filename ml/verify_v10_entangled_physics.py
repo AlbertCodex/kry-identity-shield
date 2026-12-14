@@ -1,5 +1,5 @@
 """
-KRY Anti-Spoofing 10.0 "Entangled Identity Physics" — Live E2E Verification Suite
+KRY Anti-Spoofing 10.0 "Entangled Identity Physics" - Live E2E Verification Suite
 =================================================================================
 Tests ALL 4 thermonuclear v10.0 breakthroughs against the live 7-Model (~67.3M params)
 CUDA Sidecar + TWO independent Game Studios (Studio Alpha & Studio Beta with different

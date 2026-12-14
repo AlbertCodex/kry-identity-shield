@@ -1,11 +1,10 @@
-# Security & Responsible Disclosure
+# Security & Disclosure
 
-## Privacy & Architecture Guarantees
-- **Zero Kernel Code Execution**: KRY Identity Shield operates 100% in Ring-3 user-mode without installing any kernel driver or requiring administrator privileges.
-- **Zero Raw PII**: All hardware identifiers (SMBIOS, disk, MAC, TPM EK, OS SID, DUID) are domain-separated salted HMAC-SHA256 digests before leaving the client process.
-- **No Unconsented Persistence**: Post-ban tracer tests run exclusively inside isolated sandbox directories when explicitly invoked.
+## Scope & privacy notes
+- KRY Identity Shield runs strictly in Ring-3 user-mode (no kernel driver, no elevation).
+- Raw hardware identifiers (SMBIOS, disks, MACs, TPM EK, OS SID, DUID) are hashed locally with domain-separated salted HMAC-SHA256 before transmission.
+- Post-ban tracer tests only write inside isolated temporary sandbox directories when explicitly invoked.
 
-## Reporting a Vulnerability or Bypass
-If you discover a false-positive edge case, a Ring-3 spoofing bypass, or a protocol vulnerability:
-1. Open a GitHub Issue for non-sensitive bugs or hardware-quirk false positives (include redacted `--audit` output).
-2. For sensitive security issues or bypasses, contact the maintainer privately via GitHub Security Advisories before public disclosure.
+## Reporting issues or bypasses
+- For false positives on specific hardware configs, open a GitHub Issue with redacted `--audit` output.
+- For sensitive bypasses or protocol bugs, please use GitHub Security Advisories before public disclosure.

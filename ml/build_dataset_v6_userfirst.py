@@ -1,5 +1,5 @@
 """
-KRY v6.0 User-First 3.0 — 72-Channel Telemetry + Held-Out Zero-Day OOD Dataset Builder
+KRY v6.0 User-First 3.0 - 72-Channel Telemetry + Held-Out Zero-Day OOD Dataset Builder
 --------------------------------------------------------------------------------------
 Generates `kry_userfirst_v6_24m.npz`:
   - Train: 136,000 x 48 x 72 (12 classes: 5 hard-negative benign + 7 threat classes)

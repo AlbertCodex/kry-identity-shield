@@ -314,7 +314,7 @@ int main(int argc, char** argv) {
         auto dna44 = kry::BuildSpooferDnaVector44(anti, 0, anti.ntApiSplitDetected, anti.hiveGenealogyAnomaly);
         auto hw32  = kry::BuildMachineEnvVector32(anti);
         vf << "=================================================================================\n"
-           << "  KRY IDENTITY SHIELD 1.0 — FULL LOCAL VERBOSE DIAGNOSTIC DUMP (LOCAL PC ONLY!)\n"
+           << "  KRY IDENTITY SHIELD 1.0 - FULL LOCAL VERBOSE DIAGNOSTIC DUMP (LOCAL PC ONLY!)\n"
            << "  Generated Epoch: " << static_cast<uint64_t>(std::time(nullptr)) << "\n"
            << "=================================================================================\n\n"
            << "[SECTION 1] TRUST SCORE & POLICY VERDICT\n"
@@ -569,7 +569,7 @@ int main(int argc, char** argv) {
     }
 
     std::cout << "=================================================================\n"
-              << "  KRY Identity Shield 1.0 — Pure Ring-3 Hardware Identity & Anti-Spoofing CLI\n"
+              << "  KRY Identity Shield 1.0 - Pure Ring-3 Hardware Identity & Anti-Spoofing CLI\n"
               << "=================================================================\n"
               << "  TPM 2.0 Hardware    : " << (anti.tpmEkReadable ? "PRESENT" : "MISSING")
               << " | EKCertCA=" << (anti.tpmEkCertCaPinned ? "PINNED" : "UNCACHED")

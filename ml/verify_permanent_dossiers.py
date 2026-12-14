@@ -1,5 +1,5 @@
 """
-KRY Anti-Spoofing 7.5 — Permanent Machine Dossier Vault E2E Verification
+KRY Anti-Spoofing 7.5 - Permanent Machine Dossier Vault E2E Verification
 ========================================================================
 Verifies:
   1) CLI `--export-dossier` produces compact (~2-3 KB) zero-PII JSON passport of live host

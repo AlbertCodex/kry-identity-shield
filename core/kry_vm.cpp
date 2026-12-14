@@ -193,7 +193,7 @@ bool GetSelfTextSection(const BYTE*& outStart, size_t& outSize) {
 uint32_t g_baselineTextCrc = 0;
 bool g_baselineTextSet = false;
 
-// --- Layer 4 (Dynamic Polymorphic Check & Attestation VM — verifies L0..L3 PathDigest) ---
+// --- Layer 4 (Dynamic Polymorphic Check & Attestation VM - verifies L0..L3 PathDigest) ---
 void ExecuteLayer4CheckVm(const std::vector<uint8_t>& code, uint64_t l4Key, uint64_t pathDigest, const VmExecContext& ctx, VmExecResult& res, std::string& outOrderTag) {
     res.layersExecuted = (std::max)(res.layersExecuted, 5);
     auto tbl = BuildDynamicOpcodeTable(l4Key ^ 0x9999AAAABBBBCCCCULL, static_cast<uint8_t>(L3Sem::Count));

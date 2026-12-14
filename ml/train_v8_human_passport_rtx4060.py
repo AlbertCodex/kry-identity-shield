@@ -1,5 +1,5 @@
 """
-KRY Anti-Spoofing 8.0 — KryHumanPassportNet (Metric Learning 64-d -> 128-d) RTX 4060 Trainer
+KRY Anti-Spoofing 8.0 - KryHumanPassportNet (Metric Learning 64-d -> 128-d) RTX 4060 Trainer
 =============================================================================================
 Trains a ~6.8M-parameter Modality-Aware Transformer Encoder with Sub-Center ArcFace +
 Supervised Contrastive (SupCon) Loss + Hard-Negative Sibling/Same-PC Mining + Bot-Kinematics Head.

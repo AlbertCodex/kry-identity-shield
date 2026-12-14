@@ -1,5 +1,5 @@
 """
-KRY v7.0 Anti-Spoofing 4.0 — 180,000-Pair Hardware Re-Identification Dataset Builder
+KRY v7.0 Anti-Spoofing 4.0 - 180,000-Pair Hardware Re-Identification Dataset Builder
 ------------------------------------------------------------------------------------
 Generates `kry_reid_v7_22m.npz` (180,000 x 36) matching `BuildReIdPairVector` in
 `server/kry_server.cpp` 1:1 for training `KRY_ReIdSiamese22M` on NVIDIA RTX 4060.

@@ -1,4 +1,4 @@
-// KRY Identity Shield 1.0 — C# / Unity (.NET) P/Invoke Binding for KRY_AntiSpoof.dll
+// KRY Identity Shield 1.0 - C# / Unity (.NET) P/Invoke Binding for KRY_AntiSpoof.dll
 // See sdk/csharp/KryIdentityShield.cs for the full high-level Unity Anti-Cheat Companion wrapper.
 
 using System;

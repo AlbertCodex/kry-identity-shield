@@ -1,5 +1,5 @@
 """
-KRY Anti-Spoofing 5.0 — Train 3 Specialized Neural Engines on NVIDIA RTX 4060 (~2.2 min total!)
+KRY Anti-Spoofing 5.0 - Train 3 Specialized Neural Engines on NVIDIA RTX 4060 (~2.2 min total!)
 -----------------------------------------------------------------------------------------------
 1) KrySpooferDnaNet   (~2.6M params): 32-d Spoofer DNA Attribution + 64-d Wave Clustering Embedding
 2) KryBioReIdNet      (~3.2M params): 26-d Behavioral Motor Biometrics Human Re-ID (New-PC-User Zero-FP damped!)

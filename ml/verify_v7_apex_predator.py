@@ -1,5 +1,5 @@
 """
-KRY Anti-Spoofing 7.0 "Apex Predator" — Live End-to-End Verification Suite
+KRY Anti-Spoofing 7.0 "Apex Predator" - Live End-to-End Verification Suite
 ==========================================================================
 Tests:
   1) Clean Win11 Bare-Metal Host -> ALLOW (rc=0, Zero-FP on DMA/Cloud/Paleo!)

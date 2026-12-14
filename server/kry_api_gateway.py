@@ -1,5 +1,5 @@
 """
-KRY Identity Shield 1.0 — B2B & Anti-Cheat REST API Gateway & Web Console
+KRY Identity Shield 1.0 - B2B & Anti-Cheat REST API Gateway & Web Console
 --------------------------------------------------
 1) Persistent SQLite database (`kry_identity.db`): accounts, global device ledger, incidents, SPRT LLR.
 2) High-speed Vector ANN Index (PyTorch CUDA / NumPy FP16) supporting 1,000,000+ hardware embeddings (< 2ms search!).
@@ -418,7 +418,7 @@ def benchmark_1m_ann_index(n_machines: int = 1_000_000, dim: int = 64, n_queries
 
 
 DASHBOARD_HTML = """<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><title>KRY Identity Shield 1.0 — Identity Graph Console</title>
+<html lang="en"><head><meta charset="utf-8"><title>KRY Identity Shield 1.0 - Identity Graph Console</title>
 <style>
 body{background:#0b0f17;color:#e6edf3;font-family:system-ui,Segoe UI,sans-serif;margin:0;padding:24px}
 h1{margin:0 0 8px;font-size:22px;color:#58a6ff}.sub{color:#8b949e;margin-bottom:20px;font-size:13px}
@@ -428,7 +428,7 @@ h1{margin:0 0 8px;font-size:22px;color:#58a6ff}.sub{color:#8b949e;margin-bottom:
 table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:8px 10px;border-bottom:1px solid #21262d;text-align:left}
 th{color:#8b949e}canvas{width:100%;height:280px;background:#0d1117;border:1px solid #30363d;border-radius:10px}
 </style></head><body>
-<h1>KRY Identity Shield 1.0 — Global Hardware Identity & Anti-Abuse Console</h1>
+<h1>KRY Identity Shield 1.0 - Global Hardware Identity & Anti-Abuse Console</h1>
 <div class="sub">SQLite + 1M-Scale CUDA ANN Index + Global Device Reputation Ledger + Bayesian SPRT</div>
 <div class="grid" id="stats"></div>
 <div class="card" style="margin-bottom:18px"><h3 style="margin-top:0">Live Identity & Device Graph</h3><canvas id="g" width="960" height="280"></canvas></div>

@@ -1,4 +1,4 @@
-// KRY Identity Shield 1.0 — Official C# / .NET / Unity P/Invoke SDK
+// KRY Identity Shield 1.0 - Official C# / .NET / Unity P/Invoke SDK
 // Drop-in companion for Unity games (alongside Free EAC / BattlEye) and .NET B2B desktop apps.
 // Place KRY_AntiSpoof.dll in Assets/Plugins/x86_64/ (Unity) or next to your .exe (.NET).
 

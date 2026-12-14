@@ -1,11 +1,11 @@
 """
-KRY Identity Shield 1.0 — Reproducible Benchmark & Chart Generator
+KRY Identity Shield 1.0 - Reproducible Benchmark & Chart Generator
 ------------------------------------------------------------------
 Measures live performance on local Windows x64 + CUDA hardware and generates
 dark-theme publication charts under `docs/assets/`:
-  1) docs/assets/spoofer_detection_matrix.png   — Per-class TPR vs 0.000% Benign FPR
-  2) docs/assets/ensemble_latency_and_params.png — 8-Model 101.73M Params & RTX Latency
-  3) docs/assets/ood_separation_distribution.png — Benign vs Spoof vs Unseen Zero-Day OOD
+  1) docs/assets/spoofer_detection_matrix.png   - Per-class TPR vs 0.000% Benign FPR
+  2) docs/assets/ensemble_latency_and_params.png - 8-Model 101.73M Params & RTX Latency
+  3) docs/assets/ood_separation_distribution.png - Benign vs Spoof vs Unseen Zero-Day OOD
 
 Usage:
     python ml/run_benchmarks.py
@@ -166,7 +166,7 @@ def benchmark_titan_54k(titan_m, titan_ood_scale, titan_classes, device: torch.d
 
 def plot_detection_matrix(rows, gpu_name: str):
     pretty = {
-        "CLEAN_REAL_WORLD": "Clean Real-World PCs (FPR — Lower is Better)",
+        "CLEAN_REAL_WORLD": "Clean Real-World PCs (FPR - Lower is Better)",
         "USERMODE_API_HOOK_SPOOF": "User-Mode API Inline Hook (MinHook / Detours)",
         "TEMP_KERNEL_STORPORT_NDIS": "Commercial Temp Kernel (StorPort / NDIS)",
         "EFI_PERM_DXE_SMBIOS_PATCH": "Perm EFI DXE SMBIOS Patch",
@@ -215,7 +215,7 @@ def plot_detection_matrix(rows, gpu_name: str):
     ax.set_yticklabels(labels, fontsize=9.5)
     ax.set_xlim(0, 126)
     ax.set_xlabel("Detection Rate / FPR (%) at Operating Threshold p >= 0.75", fontsize=10, labelpad=8)
-    fig.suptitle("KRY Identity Shield 1.0 — Per-Class Spoofer & Private Bypass Benchmark (54,000 Held-Out Samples)",
+    fig.suptitle("KRY Identity Shield 1.0 - Per-Class Spoofer & Private Bypass Benchmark (54,000 Held-Out Samples)",
                  fontsize=12.5, fontweight="bold", y=0.97, color=TEXT)
     ax.grid(axis="x", linestyle="--", alpha=0.45)
     ax.set_axisbelow(True)
@@ -265,7 +265,7 @@ def plot_ensemble_params_and_latency(ens, gpu_name: str):
     ax2.spines["top"].set_visible(False)
     ax2.spines["right"].set_visible(False)
 
-    fig.suptitle("KRY Identity Shield 1.0 — Production CUDA Neural Sidecar Footprint & Latency",
+    fig.suptitle("KRY Identity Shield 1.0 - Production CUDA Neural Sidecar Footprint & Latency",
                  fontsize=13, fontweight="bold", y=0.98)
     plt.tight_layout(rect=[0, 0.02, 1, 0.94])
     out = ASSETS / "ensemble_latency_and_params.png"
@@ -305,7 +305,7 @@ def plot_ood_separation(dist, gpu_name: str):
     ax2.spines["top"].set_visible(False)
     ax2.spines["right"].set_visible(False)
 
-    fig.suptitle(f"KRY Identity Shield 1.0 — Probability & Zero-Day OOD Separation on 54,000 Samples ({gpu_name})",
+    fig.suptitle(f"KRY Identity Shield 1.0 - Probability & Zero-Day OOD Separation on 54,000 Samples ({gpu_name})",
                  fontsize=12.5, fontweight="bold", y=0.98)
     plt.tight_layout(rect=[0, 0.02, 1, 0.93])
     out = ASSETS / "ood_separation_distribution.png"

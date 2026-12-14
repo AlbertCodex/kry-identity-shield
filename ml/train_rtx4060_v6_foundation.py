@@ -1,5 +1,5 @@
 """
-KRY v6.0 User-First 3.0 — 24M-Parameter Foundation + Cross-Feature Attention + OOD Trainer (RTX 4060)
+KRY v6.0 User-First 3.0 - 24M-Parameter Foundation + Cross-Feature Attention + OOD Trainer (RTX 4060)
 -----------------------------------------------------------------------------------------------------
 Trains `KryOmniFoundation24M` (~24M parameters, 72 channels x 48 ticks, 12 classes + Self-Supervised
 Masked Telemetry Autoencoder OOD Head) on NVIDIA RTX 4060 with bfloat16 AMP + TF32.
